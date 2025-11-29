@@ -1,0 +1,20 @@
+<h1>Acortador de URL</h1>
+
+<input
+  type="text"
+  [(ngModel)]="longUrl"
+  placeholder="Ingresa una URL..."
+/>
+
+<button (click)="shortenUrl()" [disabled]="loading || !longUrl">
+  {{ loading ? "Procesando..." : "Acortar" }}
+</button>
+
+<div *ngIf="shortUrl">
+  <p><strong>URL acortada:</strong></p>
+  <a [href]="shortUrl" target="_blank">{{ shortUrl }}</a>
+</div>
+
+<p *ngIf="error" style="color:red">
+  {{ error }}
+</p>

@@ -1,0 +1,44 @@
+h1 {
+  text-align: center;
+  margin-top: 40px;
+}
+
+input {
+  width: 60%;
+  max-width: 500px;
+  display: block;
+  margin: 20px auto;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  display: block;
+  margin: auto;
+  padding: 12px 20px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+a {
+  text-align: center;
+  display: block;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #0d6efd;
+}
+
+p {
+  text-align: center;
+}
